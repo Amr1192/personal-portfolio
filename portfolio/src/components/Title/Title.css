@@ -1,0 +1,9 @@
+.title {
+    background-image: url(./imgs/FULLSTACK.jpg );
+    background-size: cover;
+    height: 91vh;
+}
+.footer a {
+    text-decoration: none;
+    color: white;
+}
